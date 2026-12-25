@@ -5,7 +5,7 @@ ANSII color codes for nili programing language
 ## Use
 
 ```nili
-import ansii_color as color;
+import ansii_colors.ansii_color as color;
 
 /*
 get_ansii_colors(color,mode)
