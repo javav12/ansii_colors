@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "nili": {
+      "command": "nili",
+      "args": ["mcp"]
+    }
+  }
+}
