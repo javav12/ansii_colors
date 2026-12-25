@@ -149,3 +149,5 @@ pub func get_ansii_colors(color:str,mode:u8=0) -> str{
         return "\x1b[0m";
     }
 }
+
+func main(){}
