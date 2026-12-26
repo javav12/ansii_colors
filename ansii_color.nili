@@ -150,4 +150,27 @@ pub func get_color(color:str,mode:u8=0) -> str{
     }
 }
 
+pub func get_ansii_color(color:str,mode:u8=0) -> str{
+    /*
+    gets ansii color based on mode and color
+
+    color: str (black,
+        red,
+        green,
+        yellor,
+        blue,
+        purple,
+        cyan,
+        white)
+    mode:u8 (0=regular,
+        1=bold,
+        2=underline,
+        3=background,
+        4=high_intensity,
+        5=bold_high_intensity,
+        6=background_high_intensity)
+    */
+    return get_color(color,mode);
+}
+
 func main(){}
