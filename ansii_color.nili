@@ -96,7 +96,7 @@ func _high_bg(color: str) -> str {
     }
 }
 
-pub func get_ansii_colors(color:str,mode:u8=0) -> str{
+pub func get_color(color:str,mode:u8=0) -> str{
     /*
     gets ansii color based on mode and color
 
