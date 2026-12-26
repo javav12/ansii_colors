@@ -5,10 +5,10 @@ ANSII color codes for nili programing language
 ## Use
 
 ```nili
-import ansii_colors.ansii_color as color;
+import ansii_color as color;
 
 /*
-get_ansii_colors(color,mode)
+get_color(color,mode)
 
 color: str (black,
         red,
@@ -27,7 +27,7 @@ mode:u8 (0=regular,
         6=background_high_intensity)
 */
 func main(){
-    print(color.get_ansii_colors("red",0));
+    print(color.get_color("red",0));
     print("Hello red world");
 }
 ```
